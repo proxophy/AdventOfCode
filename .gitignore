@@ -25,3 +25,5 @@ practice2019/build.sbt
 
 aoc2022/scrape.py
 aoc2022/templ
+
+*/__pycache__/
