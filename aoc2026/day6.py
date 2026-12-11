@@ -1,6 +1,7 @@
 from math import sqrt
 
 import numpy as np
+import numpy.typing as npt
 
 
 def bfs_dist(edges: list[list[int]], start: int):
@@ -70,10 +71,10 @@ def part2(content: str, test: bool):
 
         return np.array((-1, -1))
 
-    def sign(num) -> int:
+    def sign(num: int) -> int:
         return -1 if num < 0 else 1
 
-    def get_diff_transform(d1: np.ndarray, d2: np.ndarray):
+    def get_diff_transform(d1: npt.NDArray[np.int_], d2: npt.NDArray[np.int_]):
         if abs(d1[0]) != abs(d2[0]):
             return np.array(
                 [[0, sign(d1[1]) * sign(d2[0])], [sign(d1[0]) * sign(d2[1]), 0]]
